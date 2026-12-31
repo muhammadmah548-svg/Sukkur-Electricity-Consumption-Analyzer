@@ -1,0 +1,38 @@
+{
+  "name": "NEPRA uniform domestic tariff, S.R.O. 279(I)/2026",
+  "as_of": "2026-12-22",
+  "next_review": "Annual rebasing is due from 1 January 2027 - update this file when the new SRO is notified.",
+  "lifeline": [
+    {"upto": 50, "rate": 3.95, "fixed_per_kw": 0},
+    {"upto": 100, "rate": 7.74, "fixed_per_kw": 0}
+  ],
+  "lifeline_minimum_charge": 75,
+  "protected": [
+    {"upto": 100, "rate": 10.54, "fixed_per_kw": 200},
+    {"upto": 200, "rate": 13.01, "fixed_per_kw": 300}
+  ],
+  "unprotected": [
+    {"upto": 100, "rate": 22.44, "fixed_per_kw": 275},
+    {"upto": 200, "rate": 28.91, "fixed_per_kw": 300},
+    {"upto": 300, "rate": 33.10, "fixed_per_kw": 350},
+    {"upto": 400, "rate": 36.46, "fixed_per_kw": 400},
+    {"upto": 500, "rate": 38.95, "fixed_per_kw": 500},
+    {"upto": 600, "rate": 40.22, "fixed_per_kw": 675},
+    {"upto": 700, "rate": 41.85, "fixed_per_kw": 675},
+    {"upto": null, "rate": 47.20, "fixed_per_kw": 675}
+  ],
+  "fc_surcharge": {"lifeline": 0.0, "protected": 0.43, "unprotected": 3.23},
+  "qta": 1.1948,
+  "qta_label": "Quarterly adjustment, Dec 2026 - Feb 2027 bills",
+  "ffca": 2.86,
+  "ffca_label": "Forward-looking fuel cost adjustment, Dec 2026 - Feb 2027 bills",
+  "electricity_duty_pct": 1.5,
+  "gst_pct": 18.0,
+  "income_tax_nonfiler_pct": 7.5,
+  "income_tax_threshold": 25000,
+  "sources": [
+    "https://www.powerpost.pk/tariffs",
+    "https://qaaf.com.pk/electricity-bill-calculator/",
+    "https://www.urdupoint.com/business/explained/why-electricity-bill-is-so-high.html"
+  ]
+}
